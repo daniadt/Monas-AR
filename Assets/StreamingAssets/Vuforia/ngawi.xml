@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="logo_uin" size="6.690000 9.164316" />
+    <ImageTarget name="walisongo" size="6.690000 1.160912" />
+    <ImageTarget name="tanjidor" size="6.690000 6.690000" />
+    <ImageTarget name="menggoda" size="6.690000 6.690000" />
+    <ImageTarget name="gott" size="6.690000 3.763461" />
+  </Tracking>
+</QCARConfig>
